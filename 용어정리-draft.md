@@ -1,8 +1,7 @@
 # 홈 화면 
 API 따로
-
-```json
 - time 단위는 분으로 한다.
+```json
 {
   "title": "가까운 여행지 둘러보기",
   "contents":[
