@@ -2,6 +2,7 @@
 API 따로
 
 ```json
+- time 단위는 분으로 한다.
 {
   "title": "가까운 여행지 둘러보기",
   "contents":[
@@ -9,7 +10,7 @@ API 따로
       "location":"서울",
       "imageURL":"~~.jpg"
       "type":"차",
-      "time":30, (분 단위?)
+      "time":30, 
         },
           {
       "location":"경주",
@@ -39,10 +40,10 @@ API 따로
 ```json
 {
     "checkIn": 20210517,
-    "checkOut": ,
+    "checkOut": 20210520,
     "priceRange": {
-        "minPrice": 
-        "maxPrice":
+        "minPrice": 100000,
+        "maxPrice": 200000
     },
     "guest":{
         "adult": 2, 
@@ -52,6 +53,7 @@ API 따로
 }
 ```
 ## 숙소 정보
+- coordinate:는 지도상 좌표 정보이다.
 ```json
 {
     "stayCount":300
@@ -81,8 +83,7 @@ API 따로
 ```
 ### 예약하기 모달
 - request: id 보내기
-- 
-- 4% 주 단위요금은 전체 요금\*4%
+- 4% 주 단위요금은 FE, iOS에서 전체 요금\*4%로 계산한다.
 ```json
 {
     "cleaningFee": 25996,
@@ -95,7 +96,7 @@ API 따로
 {
     "id": 숙소 아이디
     "checkIn": 20210517,
-    "checkOut": ,
+    "checkOut": 20210520,
     "guest":{
         "adult": 2, 
         "child": 2,
