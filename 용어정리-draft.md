@@ -1,5 +1,5 @@
 # 홈 화면 
-API 따로
+## 가까운 여행지 둘러보기 탭 (+iOS 근처의 인기 여행지)
 - time 단위는 분으로 한다.
 ```json
 {
@@ -7,19 +7,20 @@ API 따로
   "contents":[
       {
       "location": "서울",
-      "imageURL": "~~.jpg"
+      "imageURL": "~~.jpg",
       "type": "차",
       "time":30, 
       },
       {
       "location": "경주",
-      "imageURL": "~~.jpg"
+      "imageURL": "~~.jpg",
       "type": "차",
       "time":75,
        },
     ]
 }
 ```
+### 어디서나, 여행은 살아보는 거야 탭
 ```json
 {
     "title":"어디서나, 여행은 살아보는 거야",
@@ -35,6 +36,7 @@ API 따로
         ]
 }
 ```
+# 숙소 검색
 ## Request
 ```json
 {
@@ -55,11 +57,11 @@ API 따로
 - coordinate:는 지도상 좌표 정보이다.
 ```json
 {
-    "stayCount":300
+    "stayCount":300,
     "stays":
         [
         {
-        "id": 3
+        "id": 3,
         "location":"서초구",
         "category":"아파트",
         "title":"spacious 어쩌고",
@@ -91,9 +93,10 @@ API 따로
 }
 ```
 ### 모달 POST
+- id는 숙소 id.
 ```json
 {
-    "id": 숙소 아이디
+    "id": 3,
     "checkIn": 20210517,
     "checkOut": 20210520,
     "guest":{
@@ -111,7 +114,7 @@ API 따로
     "title": "spacious and comfortable cozy house #4",
     "rating": 4.8,
     "reviewCount": 127,
-    "location": "서초구 서울"
+    "location": "서초구 서울",
     "host": {
         "name": "Jong",
         "imageURL": "Jong 프사 URL"
