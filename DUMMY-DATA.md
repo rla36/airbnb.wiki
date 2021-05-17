@@ -283,3 +283,13 @@ const DUMMY = {
 };
 
 ```
+
+### Modal
+
+```javascript
+const DUMMY = {
+  cleaningFee: 25996,
+  serviceFee: 182468,
+  occupancyTaxesAndFee: 18247,
+};
+```
