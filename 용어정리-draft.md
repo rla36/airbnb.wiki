@@ -1,6 +1,7 @@
 # 홈 화면 
 API 따로
 
+```json
 {
   "title": "가까운 여행지 둘러보기",
   "contents":[
@@ -17,8 +18,9 @@ API 따로
       "time":75, (분 단위?)
         },
     ]
-},
-
+}
+```
+```json
 {
     "title":"어디서나, 여행은 살아보는 거야",
     "contents":[
@@ -32,8 +34,9 @@ API 따로
         }
         ]
 }
-
+```
 ## Request
+```json
 {
     "checkIn": 20210517,
     "checkOut": ,
@@ -47,9 +50,9 @@ API 따로
         "infant": 1
     }
 }
-
+```
 ## 숙소 정보
-
+```json
 {
     "stayCount":300
     "stays":
@@ -75,18 +78,20 @@ API 따로
         }
         ]
 }
-
+```
 ### 예약하기 모달
 - request: id 보내기
 - 
 - 4% 주 단위요금은 전체 요금\*4%
+```json
 {
     "cleaningFee": 25996,
     "serviceFee": 182468,
     "occupancyTaxesAndFee": 18247
 }
-
+```
 ### 모달 POST
+```json
 {
     "id": 숙소 아이디
     "checkIn": 20210517,
@@ -97,9 +102,10 @@ API 따로
         "infant": 1
     }
 }
-
+```
 # IOS
 ## 상세보기 
+```json
 {
     "imageURL",
     "title"
@@ -112,7 +118,7 @@ API 따로
     },
     
 }
-
+```
 
 "description"
 
@@ -127,9 +133,10 @@ user-> wishlist넣기.
 
 }
 - 상세 보기
+```json
 {
     "imageURL": " ~",
     "location": "서초구 서울",
     "title": ""
 }
-
+```
