@@ -14,3 +14,17 @@
 - 상태 관리는 Recoil을 사용하되, 먼저 useReducer, contextAPI로 완성 후 리팩토링 한다.
 - Calendar, Modal, Chart는 오픈소스 컴포넌트 형태로 만들어서 사용 및 배포한다.
 
+
+## 일일 계획
+
+### 0518(화)
+
+- Chakra UI 라이브러리 학습
+- Dummy Data 기반으로 마크업 구성. 
+  - 상태관리는 useReducer, contextAPI로. 
+  - Calendar, Chart 부분은 제외
+  - 애니메이션 제외
+  - 지도 제외 
+
+- React-Router 연결
+  
