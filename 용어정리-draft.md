@@ -73,7 +73,7 @@ API 따로
         "amenities": [
             "주방", "무선인터넷","에어컨"
         ],
-        "totalPrice": 82953,
+        "pricePerNight": 82953,
         "rating": 4.8,
         "reviewCount": 127,
         "coordinate": 
