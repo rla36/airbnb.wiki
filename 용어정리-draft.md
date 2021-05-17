@@ -7,17 +7,17 @@ API 따로
   "title": "가까운 여행지 둘러보기",
   "contents":[
       {
-      "location":"서울",
-      "imageURL":"~~.jpg"
-      "type":"차",
+      "location": "서울",
+      "imageURL": "~~.jpg"
+      "type": "차",
       "time":30, 
-        },
-          {
-      "location":"경주",
-      "imageURL":"~~.jpg"
-      "type":"차",
-      "time":75, (분 단위?)
-        },
+      },
+      {
+      "location": "경주",
+      "imageURL": "~~.jpg"
+      "type": "차",
+      "time":75,
+       },
     ]
 }
 ```
@@ -108,16 +108,22 @@ API 따로
 ## 상세보기 
 ```json
 {
-    "imageURL",
-    "title"
+    "imageURL": "숙소사진URL",
+    "title": "spacious and comfortable cozy house #4",
     "rating": 4.8,
     "reviewCount": 127,
-    "location": 
+    "location": "서초구 서울"
     "host": {
-        "name":
-        "imageURL"
+        "name": "Jong",
+        "imageURL": "Jong 프사 URL"
     },
-    
+    "option":{
+            "maxGuestCount":3,
+            "roomType":"원룸",
+            "bedCount": 1,
+            "bathroomCount": 1
+    },
+    "description": "강남역 5번 출구에서 ~",    
 }
 ```
 
