@@ -111,6 +111,8 @@ const DUMMY = {
   stays: [
     {
       id: 1,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "계양구",
       category: "아파트",
       title: "title 1",
@@ -128,6 +130,8 @@ const DUMMY = {
     },
     {
       id: 2,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "성북구",
       category: "아파트",
       title: "title 1",
@@ -145,6 +149,8 @@ const DUMMY = {
     },
     {
       id: 3,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "광진구",
       category: "아파트",
       title: "title 1",
@@ -162,6 +168,8 @@ const DUMMY = {
     },
     {
       id: 4,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "부평구",
       category: "아파트",
       title: "title 1",
@@ -179,6 +187,8 @@ const DUMMY = {
     },
     {
       id: 5,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "구구구",
       category: "아파트",
       title: "title 1",
@@ -196,6 +206,8 @@ const DUMMY = {
     },
     {
       id: 6,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "구일은구",
       category: "아파트",
       title: "title 1",
@@ -213,6 +225,8 @@ const DUMMY = {
     },
     {
       id: 7,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "종로구",
       category: "아파트",
       title: "title 1",
@@ -230,6 +244,8 @@ const DUMMY = {
     },
     {
       id: 8,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "서대문구",
       category: "아파트",
       title: "title 1",
@@ -247,6 +263,8 @@ const DUMMY = {
     },
     {
       id: 9,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "강남구",
       category: "아파트",
       title: "title 1",
@@ -264,6 +282,8 @@ const DUMMY = {
     },
     {
       id: 10,
+      imgURL:
+        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
       location: "서초구",
       category: "아파트",
       title: "title 1",
@@ -281,6 +301,7 @@ const DUMMY = {
     },
   ],
 };
+
 
 ```
 
