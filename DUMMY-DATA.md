@@ -78,30 +78,30 @@ const DUMMY = {
 
 ```javascript
 const DUMMY = {
-  title: "어디서나, 여행은 살아보는 거야",
-  contents: [
-    {
-      imageURL:
-        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/theme_1.jpg?raw=true",
-      themeTitle: "자연생활을 만끽할 수 있는 장소",
-    },
-    {
-      imageURL:
-        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/theme_2.jpg?raw=true",
-      themeTitle: "독특한 공간",
-    },
-    {
-      imageURL:
-        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/theme_3.jpg?raw=true",
-      themeTitle: "집 전체",
-    },
-    {
-      imageURL:
-        "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/theme_all.jpg?raw=true",
-      themeTitle: "반려동물 동반 가능",
-    },
-  ],
-};
+    title: "어디서나, 여행은 살아보는 거야",
+    contents: [
+      {
+        imageURL:
+          "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/theme_1.jpg?raw=true",
+        themaTitle: "자연생활을 만끽할 수 있는 장소",
+      },
+      {
+        imageURL:
+          "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/theme_2.jpg?raw=true",
+        themaTitle: "독특한 공간",
+      },
+      {
+        imageURL:
+          "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/theme_3.jpg?raw=true",
+        themaTitle: "집 전체",
+      },
+      {
+        imageURL:
+          "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/theme_all.jpg?raw=true",
+        themaTitle: "반려동물 동반 가능",
+      },
+    ],
+  };
 
 ```
 
