@@ -1,4 +1,3 @@
-# API 문서
 ## 홈 화면  
 
 ### 가까운 여행지 둘러보기 탭  
@@ -101,4 +100,13 @@
         }
     ]
 }
+```
+
+## 검색 결과
+![image](https://user-images.githubusercontent.com/74045466/119429357-a7c68680-bd49-11eb-805e-ef69fafa69a5.png)
+- method: get
+- url: /api/stay/search?checkIn={checkInDate}&checkOut={checkOutDate}&minPrice={minPrice}&maxPrice={maxPrice}&adult={adult}&child={child}&infant={infant}
+  - example: /api/stay/search?checkIn=20210520&checkOut=20210523&minPrice=100000&maxPrice=150000&adult=2&child=2&infant=1
+- response
+```json
 ```
