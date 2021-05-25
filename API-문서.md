@@ -104,11 +104,12 @@
 
 ## 검색 결과
 ### 검색 조건에 맞는 숙소 목록 조회하기
-<img width="651" alt="제목 없음" src="https://user-images.githubusercontent.com/74045466/119430020-f4f72800-bd4a-11eb-975f-fc0a7461c5d3.png">
-- method: get
+<img width="651" alt="제목 없음" src="https://user-images.githubusercontent.com/74045466/119430020-f4f72800-bd4a-11eb-975f-fc0a7461c5d3.png">  
+
+- method: get  
 - url: /api/stay/search?checkIn={checkInDate}&checkOut={checkOutDate}&minPrice={minPrice}&maxPrice={maxPrice}&adult={adult}&child={child}&infant={infant}
-  - example: /api/stay/search?checkIn=20210520&checkOut=20210523&minPrice=100000&maxPrice=150000&adult=2&child=2&infant=1
-- response
+  - example: /api/stay/search?checkIn=20210520&checkOut=20210523&minPrice=100000&maxPrice=150000&adult=2&child=2&infant=1  
+- response  
 ```json
 {
     "stayCount": 2,
