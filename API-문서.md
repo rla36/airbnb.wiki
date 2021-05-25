@@ -120,7 +120,6 @@
             "location": "서초구",
             "category": "아파트",
             "title": "Spacious and Comfortable cozy house #4",
-            "description": "강남역 5번 출구에서 도보로 이동 가능",
             "option": {
                 "id": 1,
                 "maxGuestCount": 3,
@@ -145,7 +144,6 @@
             "location": "북극",
             "category": "이글루",
             "title": "크롱과 뽀로로의 이글루",
-            "description": "강남역 5번 출구에서 도보로 이동 가능",
             "option": {
                 "id": 2,
                 "maxGuestCount": 3,
@@ -166,9 +164,14 @@
     ]
 }
 ```
+! 새로운 정보를 추가하지 않는 단순 조희이므로 get method를 사용해야하며, 따라서 body가 없으므로 url에 검색 조건을 다는 것이 좋을 것 같다. 
 
 ### 검색된 숙소 상세 조회하기(iOS)
 ![image](https://user-images.githubusercontent.com/74045466/119431580-cc246200-bd4d-11eb-9a1c-7c85cac476f6.png)
+
 - method: get
 - url: /api/stay/search?checkIn={checkInDate}&checkOut={checkOutDate}&minPrice={minPrice}&maxPrice={maxPrice}&adult={adult}&child={child}&infant={infant}/{stayID}
-- 
+- response
+```json
+```
+! 상세보기 이미지 여러장 - imageURL은 썸네일, 대표 이미지로 하고 detailImageURL 추가로 보내드려야할 것 같다. 
