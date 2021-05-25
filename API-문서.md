@@ -103,10 +103,71 @@
 ```
 
 ## 검색 결과
-![image](https://user-images.githubusercontent.com/74045466/119429357-a7c68680-bd49-11eb-805e-ef69fafa69a5.png)
+### 검색 조건에 맞는 숙소 목록 조회하기
+<img width="651" alt="제목 없음" src="https://user-images.githubusercontent.com/74045466/119430020-f4f72800-bd4a-11eb-975f-fc0a7461c5d3.png">
 - method: get
 - url: /api/stay/search?checkIn={checkInDate}&checkOut={checkOutDate}&minPrice={minPrice}&maxPrice={maxPrice}&adult={adult}&child={child}&infant={infant}
   - example: /api/stay/search?checkIn=20210520&checkOut=20210523&minPrice=100000&maxPrice=150000&adult=2&child=2&infant=1
 - response
 ```json
+{
+    "stayCount": 2,
+    "stays": [
+        {
+            "id": 1,
+            "imageURL": "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
+            "location": "서초구",
+            "category": "아파트",
+            "title": "Spacious and Comfortable cozy house #4",
+            "description": "강남역 5번 출구에서 도보로 이동 가능",
+            "option": {
+                "id": 1,
+                "maxGuestCount": 3,
+                "roomType": "원룸",
+                "bedCount": 1,
+                "bathroomCount": 1
+            },
+            "amenities": [
+                "주방",
+                "무선인터넷",
+                "에어컨",
+                "헤어 드라이기"
+            ],
+            "pricePerNight": 82953,
+            "rating": 4.8,
+            "reviewCount": 2,
+            "coordinate": 1111.0
+        },
+        {
+            "id": 2,
+            "imageURL": "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
+            "location": "북극",
+            "category": "이글루",
+            "title": "크롱과 뽀로로의 이글루",
+            "description": "강남역 5번 출구에서 도보로 이동 가능",
+            "option": {
+                "id": 2,
+                "maxGuestCount": 3,
+                "roomType": "투룸",
+                "bedCount": 2,
+                "bathroomCount": 2
+            },
+            "amenities": [
+                "주방",
+                "무선인터넷",
+                "헤어 드라이기"
+            ],
+            "pricePerNight": 50000,
+            "rating": 4.933333333333334,
+            "reviewCount": 3,
+            "coordinate": 1234.0
+        }
+    ]
+}
 ```
+
+### 검색된 숙소 상세 조회하기(iOS)
+![image](https://user-images.githubusercontent.com/74045466/119431580-cc246200-bd4d-11eb-9a1c-7c85cac476f6.png)
+- method: get
+- url: /api/stay/search?checkIn={checkInDate}&checkOut={checkOutDate}&minPrice={minPrice}&maxPrice={maxPrice}&adult={adult}&child={child}&infant={infant}/{stayID}
+- 
