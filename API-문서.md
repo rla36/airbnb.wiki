@@ -175,5 +175,35 @@
 - url: /api/stay/search?checkIn={checkInDate}&checkOut={checkOutDate}&minPrice={minPrice}&maxPrice={maxPrice}&adult={adult}&child={child}&infant={infant}/{stayID}
 - response
 ```json
+{
+    "id": 1,
+    "imageURL": "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/way_1.jpg?raw=true",
+    "location": "서초구",
+    "category": "아파트",
+    "title": "Spacious and Comfortable cozy house #4",
+    "option": {
+        "id": 1,
+        "maxGuestCount": 3,
+        "roomType": "원룸",
+        "bedCount": 1,
+        "bathroomCount": 1
+    },
+    "amenities": [
+        "주방",
+        "무선인터넷",
+        "에어컨",
+        "헤어 드라이기"
+    ],
+    "pricePerNight": 82953,
+    "rating": 4.8,
+    "reviewCount": 2,
+    "coordinate": 1111.0,
+    "host": {
+        "id": 1,
+        "name": "Jong",
+        "imageURL": "https://github.com/codesqurd-master-DD/fe-w12-airbnb/blob/main/dist/img/host_3.jpg?raw=true"
+    },
+    "description": "강남역 5번 출구에서 도보로 이동 가능"
+}
 ```
 ! 상세보기 이미지 여러장 - imageURL은 썸네일, 대표 이미지로 하고 detailImageURL 추가로 보내드려야할 것 같다. 
