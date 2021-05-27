@@ -109,8 +109,8 @@
 <img width="651" alt="제목 없음" src="https://user-images.githubusercontent.com/74045466/119430020-f4f72800-bd4a-11eb-975f-fc0a7461c5d3.png">  
 
 - method: get  
-- url: /api/stay/search?checkIn={checkInDate}&checkOut={checkOutDate}&minPrice={minPrice}&maxPrice={maxPrice}&adult={adult}&child={child}&infant={infant}
-  - example: /api/stay/search?checkIn=20210520&checkOut=20210523&minPrice=100000&maxPrice=150000&adult=2&child=2&infant=1  
+- url: /api/stay/search?lat={위도}&lng={경도}&checkIn={checkInDate}&checkOut={checkOutDate}&minPrice={minPrice}&maxPrice={maxPrice}&adult={adult}&child={child}&infant={infant}
+  - example: /api/stay/search?lat=-32.87044&lng=151.199025&checkIn=20210520&checkOut=20210523&minPrice=100000&maxPrice=150000&adult=2&child=2&infant=1  
 - response  
 ```json
 {
